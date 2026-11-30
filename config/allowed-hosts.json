@@ -1,0 +1,17 @@
+{
+  "allowedHosts": [
+    "example.com",
+    "developer.mozilla.org",
+    "httpbin.org",
+    "poki.com",
+    "www.poki.com",
+    "crazygames.com",
+    "www.crazygames.com",
+    "itch.io",
+    "*.itch.io",
+    "etheria.games",
+    "www.etheria.games",
+    "playgamesinbrowser.com",
+    "www.playgamesinbrowser.com"
+  ]
+}

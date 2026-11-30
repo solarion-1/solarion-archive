@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#080b14">
+    <title>Solarion Archive</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="toolbar">
+        <a class="brand" href="/" aria-label="Solarion Archive home"><span class="brand-mark">S</span><span>Solarion Archive</span></a>
+        <div class="controls" aria-label="Navigation controls">
+          <button id="back" class="icon-button" type="button" aria-label="Back" title="Back">←</button>
+          <button id="forward" class="icon-button" type="button" aria-label="Forward" title="Forward">→</button>
+          <button id="reload" class="icon-button" type="button" aria-label="Reload" title="Reload">↻</button>
+        </div>
+        <form id="address-form" class="address-form">
+          <label class="sr-only" for="address">Website address</label>
+          <input id="address" name="address" type="text" inputmode="url" autocomplete="url" placeholder="Enter an approved website address" spellcheck="false">
+          <button type="submit">Go</button>
+        </form>
+        <button id="home" class="home-button" type="button">Home</button>
+      </header>
+
+      <section id="home-panel" class="home-panel">
+        <div class="orb" aria-hidden="true"></div>
+        <p class="eyebrow">SOLARION ARCHIVE</p>
+        <h1>Browse your collection.</h1>
+        <p class="intro">Solarion Archive runs privately on this computer.</p>
+      </section>
+
+      <section id="viewer-panel" class="viewer-panel" hidden>
+        <div class="viewer-status"><span id="status-dot"></span><span id="status-text">Opening site…</span></div>
+        <iframe id="viewer" title="Solarion website viewer" referrerpolicy="no-referrer" sandbox="allow-forms allow-scripts allow-downloads"></iframe>
+      </section>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+</html>
